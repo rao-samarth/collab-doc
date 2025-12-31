@@ -1,0 +1,1 @@
+// undo stack structure and helper functions for file-level undo operations
